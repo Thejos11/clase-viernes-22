@@ -1,0 +1,180 @@
+/* =============================================
+   Estilos globales - Paso 2
+   ============================================= */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f7fb;
+  color: #1f2937;
+}
+
+/* =============================================
+   Menú superior (navbar) - Paso 3
+   ============================================= */
+.navbar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 5%;
+  background-color: #0f172a;
+  color: white;
+  z-index: 10;
+}
+
+.logo {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 1.2rem;
+}
+
+.nav-links {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+/* =============================================
+   Sección hero (portada) - Paso 4
+   ============================================= */
+.hero {
+  min-height: 65vh;
+  display: flex;
+  align-items: center;
+  padding: 5vw;
+  background-color: #b91600;
+  color: rgb(198, 201, 27);
+}
+
+.hero-content {
+  max-width: 720px;
+}
+
+.eyebrow {
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin: 0 0 1rem;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.9rem 1.2rem;
+  background-color: white;
+  color: #1d4ed8;
+  text-decoration: none;
+  border-radius: 12px;
+  font-weight: bold;
+}
+
+/* =============================================
+   Contenedor principal - Paso 5
+   ============================================= */
+.container {
+  width: 92%;
+  max-width: 1000px;
+  margin: 2rem auto;
+}
+
+/* =============================================
+   Tarjetas de habilidades (Flexbox) - Paso 6
+   ============================================= */
+.section h2 {
+  font-size: 2rem;
+  color: #0f172a;
+}
+
+.cards {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1;
+  min-width: 220px;
+  background-color: white;
+  padding: 1.5rem;
+  border: 1px solid #dbeafe;
+  border-radius: 16px;
+}
+
+.card h3 {
+  color: #1d4ed8;
+  margin-top: 0;
+}
+
+/* =============================================
+   Fila de perfil - Paso 7
+   ============================================= */
+.profile-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background-color: white;
+  border-radius: 16px;
+  border: 1px solid #dbeafe;
+}
+
+.profile-row img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+}
+
+.profile-row p {
+  line-height: 1.6;
+}
+
+/* =============================================
+   Etiquetas flex-wrap - Paso 8
+   ============================================= */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 2rem;
+}
+
+.tags span {
+  display: inline-block;
+  background-color: #dbeafe;
+  color: #1d4ed8;
+  padding: 10px 14px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+/* =============================================
+   Pie de página - Paso 9
+   ============================================= */
+.footer {
+  margin-top: 3rem;
+  padding: 1.5rem;
+  text-align: center;
+  background-color: #0f172a;
+  color: white;
+}
