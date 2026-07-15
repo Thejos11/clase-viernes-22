@@ -1,98 +1,163 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Landing Curso Web</title>
-  <link rel="stylesheet" href="css/styles.css">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portafolio personal con información sobre formación, habilidades, hobbies y proyectos." />
+    <title>Portafolio Profesional</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <nav class="navbar">
+        <a class="logo" href="#inicio">Portafolio</a>
+        <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-links">
+          <a href="#inicio">Inicio</a>
+          <a href="#sobre-mi">Sobre mí</a>
+          <a href="#proyectos">Proyectos</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+      </nav>
 
-  <!-- ============================
-       Menú superior - Paso 3
-       ============================ -->
-  <nav class="navbar">
-    <a class="logo" href="#inicio">WebSkills</a>
-    <div class="nav-links">
-      <a href="index.html">Inicio</a>
-      <a href="index1.html">Galería</a>
+      <header id="inicio" class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Desarrollador web · Profesional tech · Buscando nuevas oportunidades</p>
+          <h1>Construyo experiencias digitales con enfoque profesional, claro y escalable.</h1>
+          <p>
+            Soy una persona apasionada por la tecnología, el aprendizaje continuo y la creación de soluciones que conectan ideas con resultados reales.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#proyectos">Ver proyectos</a>
+            <a class="button secondary" href="#contacto">Contactar</a>
+          </div>
+          <ul class="hero-highlights">
+            <li>HTML, CSS y JavaScript</li>
+            <li>Diseño responsive</li>
+            <li>Enfoque orientado a resultados</li>
+          </ul>
+        </div>
+
+        <div class="hero-card">
+          <img
+            src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80"
+            alt="Persona trabajando en un entorno tecnológico"
+          />
+          <div class="hero-card-content">
+            <span class="pill">Disponible para colaboración</span>
+            <h3>Interesado en equipos que valoren el aprendizaje y la calidad.</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore.</p>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section id="sobre-mi" class="section">
+          <div class="section-heading">
+            <p class="eyebrow">Sobre mí</p>
+            <h2>Conocimiento, formación y personalidades que moldean mi perfil.</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent quis fermentum nisl.</p>
+          </div>
+
+          <div class="about-grid">
+            <article class="info-card large-card">
+              <h3>Estudios y formación</h3>
+              <p>
+                He fortalecido mis conocimientos en desarrollo web, diseño de interfaces y trabajo con tecnologías modernas para crear experiencias digitales claras y profesionales.
+              </p>
+              <ul class="pill-list">
+                <li>Desarrollo front-end</li>
+                <li>Diseño visual</li>
+                <li>Metodologías ágiles</li>
+              </ul>
+            </article>
+
+            <article class="info-card">
+              <h3>Hobbies</h3>
+              <p>
+                Me interesa la tecnología, la música, el deporte y la exploración constante de nuevas ideas y herramientas.
+              </p>
+            </article>
+
+            <article class="info-card">
+              <h3>Perfil profesional</h3>
+              <p>
+                Me gusta trabajar con responsabilidad, organización y una mentalidad orientada a solucionar problemas de forma creativa.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section id="proyectos" class="section">
+          <div class="section-heading">
+            <p class="eyebrow">Proyectos</p>
+            <h2>Trabajos que reflejan detalle, creatividad y enfoque técnico.</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur vitae libero eleifend.</p>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80" alt="Proyecto de desarrollo web" />
+              <div class="project-body">
+                <h3>Plataforma digital</h3>
+                <p>Landing page moderna con enfoque visual, navegación clara y estructura orientada al usuario.</p>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" alt="Proyecto colaborativo de tecnología" />
+              <div class="project-body">
+                <h3>Herramienta interactiva</h3>
+                <p>Solución práctica con componentes reutilizables y una experiencia más fluida para el usuario.</p>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80" alt="Proyecto de producto y estrategia" />
+              <div class="project-body">
+                <h3>Diseño de producto</h3>
+                <p>Enfoque orientado a comunicar valor, mejorar la presentación y reforzar la identidad de marca.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="contacto" class="section">
+          <div class="contact-card">
+            <div>
+              <p class="eyebrow">Contacto</p>
+              <h2>Hablemos de tu próximo proyecto o oportunidad.</h2>
+              <p>
+                Estoy abierto a procesos de talento humano, proyectos freelance y conversaciones sobre crecimiento profesional.
+              </p>
+            </div>
+
+            <form class="contact-form" id="contact-form">
+              <input type="text" placeholder="Tu nombre" required />
+              <input type="email" placeholder="Tu correo" required />
+              <textarea rows="4" placeholder="Cuéntame un poco sobre tu idea" required></textarea>
+              <button type="submit">Enviar mensaje</button>
+              <p class="form-status" id="form-status">Gracias por tu interés.</p>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>© <span id="year"></span> Mi portafolio · Diseñado con HTML, CSS y JavaScript</p>
+      </footer>
     </div>
-  </nav>
 
-  <!-- ============================
-       Sección hero - Paso 4
-       ============================ -->
-  <header id="inicio" class="hero">
-    <div class="hero-content">
-      <p class="eyebrow">Sesión 6 CSS</p>
-      <h1>Aprende maquetación web con CSS</h1>
-      <p>
-        Practica unidades relativas, display, position y Flexbox construyendo
-        una página moderna y fácil de entender.
-      </p>
-      <a class="button" href="#habilidades">Ver habilidades</a>
-    </div>
-  </header>
-
-  <!-- ============================
-       Contenedor principal - Paso 5
-       ============================ -->
-  <main class="container">
-
-    <!-- ==========================
-         Tarjetas de habilidades - Paso 6
-         ========================== -->
-    <section id="habilidades" class="section">
-      <h2>Habilidades de la sesión</h2>
-      <div class="cards">
-        <article class="card">
-          <h3>Unidades CSS</h3>
-          <p>Aprende a usar px, %, rem, vw y vh para controlar tamaños.</p>
-        </article>
-        <article class="card">
-          <h3>Display</h3>
-          <p>Comprende block, inline, inline-block y flex.</p>
-        </article>
-        <article class="card">
-          <h3>Flexbox</h3>
-          <p>Organiza elementos de forma flexible y adaptable.</p>
-        </article>
-      </div>
-    </section>
-
-    <!-- ==========================
-         Fila de perfil - Paso 7
-         ========================== -->
-    <section id="perfil" class="profile-row">
-      <img src="assets/Imagen.jpeg" alt="Avatar del estudiante">
-      <div>
-        <h2>Perfil del estudiante</h2>
-        <p>
-          Estoy aprendiendo a construir interfaces web usando CSS moderno,
-          unidades relativas y maquetación flexible.
-        </p>
-      </div>
-    </section>
-
-    <!-- ==========================
-         Etiquetas flex-wrap - Paso 8
-         ========================== -->
-    <section class="tags">
-      <span>HTML</span>
-      <span>CSS</span>
-      <span>Flexbox</span>
-      <span>Responsive</span>
-      <span>Maquetación</span>
-    </section>
-
-  </main>
-
-  <!-- ============================
-       Pie de página - Paso 9
-       ============================ -->
-  <footer class="footer">
-    <p>Proyecto de clase - Sesión 6 CSS: Unidades, Maquetación y Flexbox.</p>
-  </footer>
-
-</body>
+    <script src="script.js"></script>
+  </body>
 </html>
